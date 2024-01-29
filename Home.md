@@ -1,3 +1,13 @@
 Welcome to the jameslewellyn.github.io wiki!
 
-$ bundle add github-pages --group jekyll_plugins
+$ gem install bundler jekyll
+$ git clone ...
+$ cd ...
+$ jekyll new --force .
+$ bundler install
+$ bundler exec jekyll build
+$ git add .
+$ git add -f _site/
+$ git commit
+$ git push origin
+
